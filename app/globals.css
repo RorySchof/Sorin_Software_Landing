@@ -65,3 +65,304 @@ body {
   letter-spacing: 0.22em;
   text-transform: uppercase;
 }
+
+.work-copy-link {
+  display: flex;
+  align-items: flex-end;
+  min-height: 2.75rem;
+  margin-top: 1.25rem;
+}
+
+.work-panel {
+  min-width: 0;
+}
+
+.work-selector {
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+.work-selector[aria-selected="false"]:hover {
+  border-color: rgb(239 232 219 / 0.5);
+  background: rgb(239 232 219 / 0.06);
+}
+
+.work-copy {
+  display: grid;
+  min-height: 15.75rem;
+}
+
+.work-copy-item {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transition: opacity 180ms ease;
+  pointer-events: none;
+}
+
+.work-copy-item.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.work-evidence {
+  position: relative;
+  width: 100%;
+  height: 25.5rem;
+  margin: 2.5rem 0 0;
+  overflow: visible;
+}
+
+.work-evidence-item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  overflow: visible;
+  transition: opacity 180ms ease;
+  pointer-events: none;
+}
+
+.work-evidence-item.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.work-evidence img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 25.5rem;
+  object-fit: contain;
+}
+
+.work-evidence-wide img {
+  width: min(100%, 26rem);
+}
+
+@media (max-width: 767px) {
+  .work-evidence-wide img {
+    width: auto;
+    max-width: min(16.5rem, 72vw);
+    max-height: 25.5rem;
+  }
+}
+
+.work-evidence-phone img {
+  width: min(11.5rem, 52vw);
+}
+
+.work-evidence-tall img {
+  width: min(13.5rem, 58vw);
+}
+
+.device-macbook {
+  width: min(100%, 32.8rem);
+  padding: 0.78rem 0.58rem 0.82rem;
+  border-radius: 0.72rem;
+  background: #343936;
+  box-shadow:
+    0 0 0 1px #5a605b,
+    0 0 0 2px #2a2e2b,
+    0 14px 28px rgb(0 0 0 / 0.34);
+  position: relative;
+}
+
+.device-macbook::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2.35rem;
+  height: 0.46rem;
+  border-radius: 0 0 0.32rem 0.32rem;
+  background: #1c1f1d;
+  transform: translateX(-50%);
+}
+
+.device-macbook::after {
+  content: "";
+  position: absolute;
+  top: 0.14rem;
+  left: 50%;
+  width: 0.28rem;
+  height: 0.28rem;
+  border-radius: 50%;
+  background: #0b0c0b;
+  box-shadow: inset 0 0 0 1px #6a706b;
+  transform: translateX(-50%);
+}
+
+.device-macbook-screen {
+  overflow: hidden;
+  border-radius: 0.22rem;
+  background: #0d0f0e;
+}
+
+.work-evidence .device-macbook img,
+.work-evidence .device-iphone img,
+.work-evidence .device-browser img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+}
+
+.device-iphone {
+  width: min(12.15rem, 54vw);
+  padding: 0.34rem;
+  border-radius: 1.72rem;
+  background: #232624;
+  box-shadow:
+    0 0 0 1px rgb(239 232 219 / 0.08),
+    0 10px 22px rgb(0 0 0 / 0.22);
+  position: relative;
+}
+
+.device-iphone-screen {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.4rem;
+  background: #0d0f0e;
+}
+
+.device-iphone-screen::before {
+  content: "";
+  position: absolute;
+  top: 0.42rem;
+  left: 50%;
+  z-index: 1;
+  width: 27%;
+  height: 0.68rem;
+  border-radius: 999px;
+  background: #0b0c0b;
+  transform: translateX(-50%);
+}
+
+.device-iphone-captured .device-iphone-screen::before {
+  content: none;
+}
+
+.device-browser {
+  width: min(100%, 32.8rem);
+  overflow: hidden;
+  border-radius: 0.62rem;
+  background: #343936;
+  box-shadow:
+    0 0 0 1px #5a605b,
+    0 0 0 2px #2a2e2b,
+    0 14px 28px rgb(0 0 0 / 0.34);
+  position: relative;
+}
+
+.device-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+  height: 1.55rem;
+  padding: 0 0.7rem;
+}
+
+.device-browser-bar span {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: #6d736e;
+}
+
+.device-browser-screen {
+  overflow: hidden;
+  background: #0d0f0e;
+}
+
+@media (min-width: 768px) {
+  .work-copy {
+    min-height: 12.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .work-copy {
+    min-height: 13.5rem;
+  }
+
+  .work-evidence {
+    height: 27rem;
+  }
+
+  .work-evidence img {
+    max-height: 27rem;
+  }
+
+  .work-evidence-wide img {
+    width: 28rem;
+  }
+
+  .work-evidence-phone img {
+    width: 12.25rem;
+  }
+
+  .work-evidence-tall img {
+    width: 14.5rem;
+  }
+
+  .device-macbook,
+  .device-browser {
+    width: min(100%, 36.2rem);
+  }
+
+  .device-iphone {
+    width: 12.55rem;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .device-macbook,
+  .device-iphone,
+  .device-browser {
+    transform-origin: center center;
+    transition:
+      transform 220ms ease,
+      box-shadow 220ms ease;
+  }
+
+  .device-macbook:hover,
+  .device-browser:hover {
+    z-index: 1;
+    transform: scale(1.04);
+    box-shadow:
+      0 0 0 1px #5a605b,
+      0 0 0 2px #2a2e2b,
+      0 18px 36px rgb(0 0 0 / 0.42);
+  }
+
+  .device-iphone:hover {
+    z-index: 1;
+    transform: scale(1.04);
+    box-shadow:
+      0 0 0 1px rgb(239 232 219 / 0.1),
+      0 14px 28px rgb(0 0 0 / 0.3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-selector,
+  .work-copy-item,
+  .work-evidence-item {
+    transition: none;
+  }
+
+  .device-macbook,
+  .device-iphone,
+  .device-browser,
+  .device-macbook:hover,
+  .device-iphone:hover,
+  .device-browser:hover {
+    transform: none;
+    transition: none;
+  }
+}
