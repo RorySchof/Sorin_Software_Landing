@@ -11,8 +11,10 @@ export function Capabilities() {
           Software that has to work after launch.
         </h2>
         <p className="mt-6 max-w-2xl text-[1.08rem] leading-8 text-muted">
-          Hire the studio to design and build the product, or to improve
-          software that is already in use.
+          From a new business idea to a better way of working, we create
+          software that makes a practical difference. Every project starts with
+          understanding what matters and ends with something built to deliver
+          it.
         </p>
 
         <div className="mt-12 divide-y divide-line border-y border-line">

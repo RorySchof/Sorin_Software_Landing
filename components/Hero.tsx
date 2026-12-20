@@ -1,5 +1,3 @@
-import { site } from "@/lib/content";
-
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-dark text-paper">
@@ -14,7 +12,7 @@ export function Hero() {
         <div className="relative grid gap-12 xl:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)] xl:items-end">
           <div>
             <p className="text-[0.78rem] tracking-[0.2em] text-sage uppercase">
-              Independent studio · {site.location}
+              Software studio · Toronto, Canada
             </p>
             <h1 className="mt-8 max-w-4xl font-display text-[clamp(3.1rem,8.4vw,7.2rem)] leading-[0.86] font-extrabold tracking-[-0.06em]">
               Working software
@@ -37,7 +35,7 @@ export function Hero() {
           <p className="max-w-2xl text-[1.08rem] leading-8 text-paper/80">
             Sorin Software builds its own products and partners with businesses
             and startup founders to turn ideas, workflows, and opportunities
-            into software people can use.
+            into software you can trust.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
             <a

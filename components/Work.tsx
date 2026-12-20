@@ -30,7 +30,7 @@ export function Work() {
         <div>
           <div className="flex items-baseline justify-between gap-4">
             <p className="text-[0.78rem] tracking-[0.2em] text-sage uppercase">
-              Selected work
+              Selected Work
             </p>
             <p
               className="text-[0.78rem] tracking-[0.2em] text-paper/55 uppercase"
@@ -183,7 +183,7 @@ export function Work() {
                         />
                       </div>
                     </div>
-                  ) : project.id === "roof-inspector" ? (
+                  ) : (
                     <div className="device-browser">
                       <div className="device-browser-bar" aria-hidden="true">
                         <span />
@@ -201,15 +201,6 @@ export function Work() {
                         />
                       </div>
                     </div>
-                  ) : (
-                    <Image
-                      src={project.image.src}
-                      alt={selected ? project.image.alt : ""}
-                      width={project.image.width}
-                      height={project.image.height}
-                      unoptimized
-                      loading="eager"
-                    />
                   )}
                 </div>
               );

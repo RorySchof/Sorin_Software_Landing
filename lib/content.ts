@@ -3,7 +3,7 @@ export const site = {
   tagline: "Independent by design. Selective by choice.",
   location: "Toronto, Canada",
   founder: "Rory Schofield",
-  email: "roryschofield@gmail.com",
+  email: "contact@sorinsoftware.com",
   title: "Sorin Software — Independent software studio in Toronto",
   description:
     "Sorin Software is a founder-led studio in Toronto. We build our own software products and partner with businesses and founders to create useful, working software.",
@@ -25,35 +25,35 @@ export const navigation = [
 
 export const outcomes = [
   {
-    title: "Clearer operations",
-    body: "Turn a workflow that lives in inboxes, spreadsheets, and memory into software that fits the way the work is actually done.",
+    title: "Products",
+    body: "We build software around ideas worth pursuing, from products developed in-house to opportunities we explore with clients. The aim is to turn promising ideas into thoughtful, lasting products.",
   },
   {
-    title: "Working products",
-    body: "Take an idea past the first screen and into a product people can sign into, return to, and rely on.",
+    title: "Partnerships",
+    body: "We work alongside businesses and founders to understand what they're trying to achieve and develop software that helps them get there. Good partnerships start with listening and are built on shared ambition.",
   },
   {
-    title: "Software that lasts",
-    body: "Build with launch in mind: readable, maintainable, and useful after the first version is in someone’s hands.",
+    title: "Craft",
+    body: "Good software takes more than good code. We bring together thoughtful design, sound engineering and attention to detail, taking responsibility for the work from the first conversation through to launch and beyond.",
   },
 ] as const;
 
 export const capabilities = [
   {
-    title: "Custom software and web applications",
-    body: "Turn a specific workflow into software that fits the work. That can mean a first version, or careful improvements to an application that already exists.",
+    title: "Custom software & web applications",
+    body: "We create tailored software that brings processes together, removes unnecessary friction and makes complex work easier to manage.",
+  },
+  {
+    title: "AI integration & automation",
+    body: "Put AI to work where it creates real value. From reducing repetitive tasks to making information more useful, we find practical ways to make your business more capable.",
   },
   {
     title: "SaaS product development",
-    body: "Build a product people can sign into, use regularly, and rely on. The goal is a working service, not a demo that stops at the first screen.",
+    body: "Bring your software idea to market. We work with founders and businesses to shape, build and launch software products, from the first concept through to a complete, operating product.",
   },
   {
     title: "Mobile applications",
-    body: "Make a focused app that is easy to return to. Clear routines, readable progress, and everyday use matter more than a long feature list.",
-  },
-  {
-    title: "AI integration and automation",
-    body: "Add AI where it saves time or helps someone take a better next step. Results should be reviewable, and the product still has to work when the model is imperfect.",
+    body: "Put useful experiences in people's hands. From customer-facing apps to tools that support teams in the field, we create mobile experiences designed around how people actually use them.",
   },
 ] as const;
 
@@ -63,7 +63,7 @@ export const projects = [
     name: "ClientTempo",
     kind: "Flagship SaaS",
     summary:
-      "A commercial platform for real estate professionals. Everyday writing — client replies, showing notes, open houses, and listings — becomes a draft the agent can review before sending.",
+      "An AI-powered toolkit for real estate professionals that makes everyday client communication, showings and marketing easier to manage. From preparing thoughtful client replies to turning rough notes into polished follow-ups and reports, ClientTempo helps agents spend less time on administration and more time with their clients.",
     href: urls.clientTempo,
     linkLabel: "Visit ClientTempo",
     image: {
@@ -78,30 +78,11 @@ export const projects = [
     },
   },
   {
-    id: "sorin-study",
-    name: "Sorin Study",
-    kind: "iPhone app",
-    summary:
-      "A launched study and habit-tracking app. People plan sessions, record daily progress, and keep a routine going.",
-    href: urls.sorinStudy,
-    linkLabel: "View on the App Store",
-    image: {
-      src: "/work/sorin-study-home.png",
-      mobileSrc: "/work/sorin-study-home.png",
-      alt: "Sorin Study on iPhone, showing a daily check-in with study sessions and progress.",
-      width: 1290,
-      height: 2796,
-      mobileWidth: 1290,
-      mobileHeight: 2796,
-      frame: "phone",
-    },
-  },
-  {
     id: "sorin-physio",
     name: "Sorin Physio",
     kind: "iPhone app",
     summary:
-      "A working app for physiotherapy and exercise tracking. People organize their exercises, log daily progress, and keep a routine going.",
+      "A mobile physiotherapy companion for organizing exercises, managing routines and tracking progress. Reminders, pain check-ins and activity history help people stay engaged with their recovery between appointments.",
     href: null,
     linkLabel: null,
     image: {
@@ -120,9 +101,9 @@ export const projects = [
     name: "Roof Inspector",
     kind: "Applied AI",
     summary:
-      "A computer vision prototype that screens a roof photograph for possible damage. Machine learning applied to a practical visual check.",
+      "An AI-powered roof assessment application that analyses property images to identify potential damage and support more informed inspection decisions.",
     href: urls.roofInspector,
-    linkLabel: "Open the prototype",
+    linkLabel: "Explore Roof Inspector",
     image: {
       src: "/work/roof-inspector-desktop.png",
       mobileSrc: "/work/roof-inspector-desktop.png",
@@ -132,6 +113,25 @@ export const projects = [
       mobileWidth: 2880,
       mobileHeight: 1800,
       frame: "wide",
+    },
+  },
+  {
+    id: "sorin-study",
+    name: "Sorin Study",
+    kind: "iPhone app",
+    summary:
+      "A study app designed to help learners organize their studies, manage their learning activities and keep track of their progress.",
+    href: urls.sorinStudy,
+    linkLabel: "View on the App Store",
+    image: {
+      src: "/work/sorin-study-home.png",
+      mobileSrc: "/work/sorin-study-home.png",
+      alt: "Sorin Study on iPhone, showing a daily check-in with study sessions and progress.",
+      width: 1290,
+      height: 2796,
+      mobileWidth: 1290,
+      mobileHeight: 2796,
+      frame: "phone",
     },
   },
 ] as const;

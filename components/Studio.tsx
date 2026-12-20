@@ -8,13 +8,11 @@ export function Studio() {
           What we do
         </p>
         <h2 className="mt-4 max-w-4xl font-display text-[clamp(2.3rem,5.2vw,4.4rem)] leading-[0.92] font-bold tracking-[-0.05em]">
-          We build our own products, and help others turn an idea or a workflow
-          into software that holds up.
+          The studio exists to make useful software.
         </h2>
         <p className="mt-8 max-w-2xl text-[1.08rem] leading-8 text-muted">
-          The studio exists to make useful software: products we run ourselves,
-          and partnerships with companies that need a clearer way to operate or
-          a working product in the world.
+          We bring ideas to life, make complex things simpler and create new
+          possibilities through software.
         </p>
 
         <div className="mt-14 grid gap-10 lg:grid-cols-3 lg:gap-12">

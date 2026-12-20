@@ -8,12 +8,12 @@ export function Contact() {
           Contact
         </p>
         <h2 className="mt-4 max-w-3xl font-display text-[clamp(2.6rem,6.4vw,5.4rem)] leading-[0.9] font-bold tracking-[-0.05em]">
-          Tell us what you are making.
+          Good things start with a conversation.
         </h2>
         <p className="mt-8 max-w-xl text-[1.08rem] leading-8 text-muted">
-          Whether it is a new product, an existing application, or a workflow
-          that needs better software, write with a short note. We stay close to
-          the work from the first conversation through launch.
+          Have an idea taking shape, a business challenge worth solving, or an
+          existing product ready for its next chapter? We'd like to hear about
+          it. Start a conversation and let's see what we can build together.
         </p>
         <p className="mt-10">
           <a
